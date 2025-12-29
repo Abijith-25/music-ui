@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1e2f, #121212);
+}
+
+.player {
+    width: 320px;
+    background: #1c1c1c;
+    border-radius: 20px;
+    padding: 20px;
+    color: white;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.album img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.song {
+    margin-top: 15px;
+}
+
+.artist {
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* Progress */
+.progress-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    font-size: 12px;
+}
+
+.progress {
+    flex: 1;
+    height: 6px;
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 35%;
+    height: 100%;
+    background: #1db954;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.controls button:hover {
+    transform: scale(1.2);
+}
+
+.controls .play {
+    background: #1db954;
+    color: black;
+    padding: 10px 14px;
+    border-radius: 50%;
+}
+
+/* Volume */
+.volume {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.volume-bar {
+    flex: 1;
+    height: 5px;
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.volume-level {
+    width: 60%;
+    height: 100%;
+    background: #1db954;
+}
